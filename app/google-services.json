@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "767426682917",
+    "project_id": "cloude-firestore-b9a53",
+    "storage_bucket": "cloude-firestore-b9a53.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767426682917:android:51026fcc80eace926a1fcc",
+        "android_client_info": {
+          "package_name": "com.example.cloudefirestore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcj1bb7aFSUkPvYvlt9APF1uSJSUWE-Bs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

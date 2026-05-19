@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="110dp"
+    android:height="120dp"
+    android:viewportWidth="110"
+    android:viewportHeight="120">
+
+    <!-- Body -->
+    <path
+        android:pathData="M10,55 Q10,15 55,10 Q100,15 100,55 L100,105 Q87,98 80,105 Q73,112 65,105 Q57,98 55,105 Q53,112 45,105 Q37,98 30,105 Q23,112 10,105 Z"
+        android:fillColor="#9333ea"/>
+
+    <!-- Left eye white -->
+    <oval
+        android:pathData="M28,36 a10,12 0 1,0 20,0 a10,12 0 1,0 -20,0"
+        android:fillColor="#FFFFFF"/>
+    <!-- Right eye white -->
+    <oval
+        android:pathData="M62,36 a10,12 0 1,0 20,0 a10,12 0 1,0 -20,0"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Left pupil -->
+    <oval
+        android:pathData="M31,39 a6,7 0 1,0 12,0 a6,7 0 1,0 -12,0"
+        android:fillColor="#1e0040"/>
+    <!-- Right pupil -->
+    <oval
+        android:pathData="M65,39 a6,7 0 1,0 12,0 a6,7 0 1,0 -12,0"
+        android:fillColor="#1e0040"/>
+
+    <!-- Eye shine left -->
+    <oval
+        android:pathData="M40.5,36 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0"
+        android:fillColor="#FFFFFF"/>
+    <!-- Eye shine right -->
+    <oval
+        android:pathData="M74.5,36 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Smile -->
+    <path
+        android:pathData="M40,68 Q48,74 55,68 Q62,74 70,68"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Teeth dots -->
+    <oval android:pathData="M45,69 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" android:fillColor="#FFFFFF"/>
+    <oval android:pathData="M53,72 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" android:fillColor="#FFFFFF"/>
+    <oval android:pathData="M61,69 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" android:fillColor="#FFFFFF"/>
+
+</vector>
